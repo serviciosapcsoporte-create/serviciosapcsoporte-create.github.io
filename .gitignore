@@ -1,0 +1,9 @@
+site-src/node_modules/
+site-src/dist/
+.env
+*.zip
+*.xlsx
+*.log
+*.err
+*.bak
+~$*
